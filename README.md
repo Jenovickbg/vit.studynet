@@ -29,3 +29,8 @@ Le formulaire n'a pas de serveur : il prépare le message et l'ouvre
 ## Mise en ligne
 
 Copier le dossier tel quel sur n'importe quel hébergement web (Nginx, Apache, Netlify, GitHub Pages…).
+
+## Police et images
+
+- Police : **Geist** (Vercel), hébergée localement dans `assets/fonts/` (licence SIL OFL, voir `Geist-LICENSE.txt`). Aucun appel à Google Fonts.
+- Photo d'accueil : « African Student » par Lola Azizada sur [Unsplash](https://unsplash.com/photos/a-woman-in-a-graduation-cap-and-gown-w8bE2Jm6Rlo) (licence Unsplash), chargée depuis images.unsplash.com. Si elle ne charge pas, `assets/img/equipe.jpg` prend le relais.

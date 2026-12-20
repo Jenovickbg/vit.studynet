@@ -9,9 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -48,19 +46,26 @@
           <p class="lead">Notes, résultats, documents officiels : StudyNet360 donne à chaque université et à chaque école son propre portail, simple à utiliser et sûr.</p>
           <div class="hero-actions">
             <a href="#universites" class="pick pick-uni">
-              <span class="pick-title">Je représente une université</span>
-              <span class="pick-sub">Voir l'offre universités</span>
+              <span class="pick-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-7 9.2v4L12 20l7-3.8v-4L12 16l-7-3.8z"/></svg></span>
+              <span class="pick-text"><span class="pick-title">Université</span><span class="pick-sub">Voir l'offre</span></span>
+              <svg class="pick-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 5.3 8 6.6l5.4 5.4L8 17.4l1.3 1.3L16 12z"/></svg>
             </a>
             <a href="#ecoles" class="pick pick-ecole">
-              <span class="pick-title">Je représente une école</span>
-              <span class="pick-sub">Voir l'offre écoles</span>
+              <span class="pick-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2zM4 11v7H3v3h18v-3h-1v-7h-3v7h-3v-7h-4v7H7v-7H4z"/></svg></span>
+              <span class="pick-text"><span class="pick-title">École</span><span class="pick-sub">Voir l'offre</span></span>
+              <svg class="pick-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 5.3 8 6.6l5.4 5.4L8 17.4l1.3 1.3L16 12z"/></svg>
             </a>
           </div>
         </div>
 
         <!-- Objet visuel : un document officiel émis par la plateforme -->
-        <figure class="doc-stage" aria-label="Exemple de relevé de notes généré par StudyNet360">
-          <div class="doc doc-back" aria-hidden="true"></div>
+        <figure class="hero-visual" aria-label="Une diplômée et un relevé de notes généré par StudyNet360">
+          <div class="photo">
+            <img src="https://images.unsplash.com/photo-1709811240710-cff5f04deb44?auto=format&amp;fit=crop&amp;w=1200&amp;h=1500&amp;q=80"
+                 alt="Une étudiante en toge de diplômée"
+                 width="1200" height="1500" fetchpriority="high"
+                 onerror="this.onerror=null;this.src='assets/img/equipe.jpg';">
+          </div>
           <div class="doc">
             <div class="doc-bar">
               <span class="doc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -172,8 +177,9 @@
     <!-- À propos -->
     <section class="about" id="apropos" aria-labelledby="t-about">
       <div class="wrap about-grid">
-        <h2 id="t-about">Conçu à Kinshasa, pour les établissements d'ici.</h2>
+        <img class="about-photo" src="assets/img/equipe.jpg" alt="Une collaboratrice travaille sur son ordinateur portable" width="1400" height="933" loading="lazy">
         <div class="about-text">
+          <h2 id="t-about">Conçu à Kinshasa, pour les établissements d'ici.</h2>
           <p>StudyNet360 est développé par <strong>Numerika 360 SARL</strong>, une entreprise congolaise qui conçoit des solutions numériques pour les institutions.</p>
           <p>Nous connaissons le quotidien des universités et des écoles de la RDC, et nous construisons des outils qui s'y adaptent, pas l'inverse.</p>
           <a href="https://numerika360sarl.com/" class="text-link" target="_blank" rel="noopener">Découvrir Numerika 360</a>
@@ -198,8 +204,10 @@
         <form class="form" id="devis-form" novalidate>
           <fieldset class="segmented">
             <legend>Vous représentez</legend>
-            <label><input type="radio" name="type" value="Université" checked><span>Une université</span></label>
-            <label><input type="radio" name="type" value="École"><span>Une école</span></label>
+            <div class="segmented-track">
+              <label><input type="radio" name="type" value="Université" checked><span>Une université</span></label>
+              <label><input type="radio" name="type" value="École"><span>Une école</span></label>
+            </div>
           </fieldset>
           <div class="field">
             <label for="f-nom">Nom complet</label>
