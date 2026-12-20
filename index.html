@@ -5,22 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>StudyNet360 – Gestion académique pour universités et écoles</title>
   <meta name="description" content="StudyNet360 : la plateforme de gestion académique pour universités et écoles. Une solution de Numerika 360 SARL, Kinshasa.">
+  <meta name="theme-color" content="#0B2A52">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
-  <meta name="theme-color" content="#0B2A52">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ===== Navbar ===== -->
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
   <header class="header" id="header">
     <div class="wrap nav">
-      <a href="#accueil" class="brand" aria-label="StudyNet360 – Accueil">
-        <img src="assets/img/studynet360-logo.svg" alt="StudyNet360 – Gestion académique" width="180" height="60">
+      <a href="#accueil" class="brand" aria-label="StudyNet360, retour en haut">
+        <img src="assets/img/studynet360-logo.svg" alt="StudyNet360" width="168" height="56">
       </a>
       <nav class="menu" id="menu" aria-label="Navigation principale">
         <a href="#accueil" class="nav-link">Accueil</a>
@@ -29,159 +30,176 @@
         <a href="#fonctionnement" class="nav-link">Comment ça marche</a>
         <a href="#apropos" class="nav-link">À propos</a>
         <a href="#contact" class="nav-link">Contact</a>
-        <a href="#contact" class="btn btn-primary btn-sm menu-cta">Demander un devis</a>
+        <a href="#contact" class="btn btn-ink btn-sm menu-cta">Demander un devis</a>
       </nav>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="contenu">
 
-    <!-- ===== Accueil ===== -->
+    <!-- Accueil -->
     <section class="hero" id="accueil">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="wrap hero-content">
-        <p class="eyebrow">Plateforme de gestion académique</p>
-        <h1>La gestion académique de votre établissement, simple et centralisée.</h1>
-        <p class="lead">StudyNet360 accompagne les universités et les écoles dans le suivi des notes, des résultats et des documents officiels, sur un portail propre à chaque établissement.</p>
-        <div class="hero-choices">
-          <a href="#universites" class="choice choice-uni">
-            <span class="choice-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-7 9.2v4L12 20l7-3.8v-4L12 16l-7-3.8z"/></svg>
-            </span>
-            <span><strong>Je suis une université</strong><small>Découvrir l'offre universités</small></span>
-          </a>
-          <a href="#ecoles" class="choice choice-ecole">
-            <span class="choice-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2zM4 11v7H3v3h18v-3h-1v-7h-3v7h-3v-7h-4v7H7v-7H4z"/></svg>
-            </span>
-            <span><strong>Je suis une école</strong><small>Découvrir l'offre écoles</small></span>
-          </a>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Toute la vie académique de votre établissement, au même endroit.</h1>
+          <p class="lead">Notes, résultats, documents officiels : StudyNet360 donne à chaque université et à chaque école son propre portail, simple à utiliser et sûr.</p>
+          <div class="hero-actions">
+            <a href="#universites" class="pick pick-uni">
+              <span class="pick-title">Je représente une université</span>
+              <span class="pick-sub">Voir l'offre universités</span>
+            </a>
+            <a href="#ecoles" class="pick pick-ecole">
+              <span class="pick-title">Je représente une école</span>
+              <span class="pick-sub">Voir l'offre écoles</span>
+            </a>
+          </div>
         </div>
+
+        <!-- Objet visuel : un document officiel émis par la plateforme -->
+        <figure class="doc-stage" aria-label="Exemple de relevé de notes généré par StudyNet360">
+          <div class="doc doc-back" aria-hidden="true"></div>
+          <div class="doc">
+            <div class="doc-bar">
+              <span class="doc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="doc-url">votre-etablissement.studynet360.com</span>
+            </div>
+            <div class="doc-body">
+              <div class="doc-head">
+                <div>
+                  <p class="doc-kind">Relevé de notes</p>
+                  <p class="doc-name">Année académique 2025–2026</p>
+                </div>
+                <img src="assets/img/studynet360-icone.svg" alt="" class="doc-logo" width="40" height="40">
+              </div>
+              <table class="doc-table">
+                <thead>
+                  <tr><th scope="col">Cours</th><th scope="col">Note</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Statistique appliquée</td><td>16</td></tr>
+                  <tr><td>Bases de données</td><td>15</td></tr>
+                  <tr><td>Analyse numérique</td><td>14</td></tr>
+                  <tr><td>Méthodologie</td><td>17</td></tr>
+                </tbody>
+              </table>
+              <div class="doc-foot">
+                <div class="seal">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+                  <span>Document vérifiable en ligne</span>
+                </div>
+                <svg class="qr" viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges">
+                  <path d="M0 0h3v3H0zM4 0h3v3H4zM0 4h3v3H0zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM4 4h1v1H4zM6 4h1v1H6zM5 5h1v1H5zM4 6h1v1H4zM6 6h1v1H6z" fill-rule="evenodd"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </figure>
       </div>
     </section>
 
-    <!-- ===== Universités ===== -->
-    <section class="section offer offer-uni" id="universites">
+    <!-- Universités -->
+    <section class="offer offer-uni" id="universites" aria-labelledby="t-uni">
       <div class="wrap offer-grid">
-        <div class="offer-intro reveal">
-          <span class="tag tag-uni">Offre Universités</span>
-          <h2>StudyNet360 pour les universités</h2>
-          <p>Une plateforme pensée pour le système LMD, qui réunit administration, enseignants et étudiants autour d'un même outil.</p>
+        <div class="offer-head">
+          <p class="kicker">Pour les universités</p>
+          <h2 id="t-uni">Une plateforme à la mesure du système LMD.</h2>
+          <p>Administration, enseignants et étudiants travaillent sur le même outil, chacun avec l'accès qui lui revient.</p>
           <a href="#contact" class="btn btn-uni" data-type="Université">Demander un devis</a>
         </div>
-        <ul class="features reveal">
-          <li><span class="dot"></span><div><h3>Parcours académique</h3><p>Organisation des formations et des enseignements.</p></div></li>
-          <li><span class="dot"></span><div><h3>Notes et résultats</h3><p>Encodage, délibérations et publication des résultats.</p></div></li>
-          <li><span class="dot"></span><div><h3>Examens et travaux</h3><p>Suivi des évaluations et des travaux des étudiants.</p></div></li>
-          <li><span class="dot"></span><div><h3>Mémoires</h3><p>Accompagnement des travaux de fin d'études.</p></div></li>
-          <li><span class="dot"></span><div><h3>Documents officiels</h3><p>Relevés et attestations générés et vérifiables.</p></div></li>
-          <li><span class="dot"></span><div><h3>Espaces dédiés</h3><p>Un accès adapté à chaque acteur de l'université.</p></div></li>
+        <ul class="offer-list">
+          <li><h3>Parcours académique</h3><p>Formations et enseignements organisés en un seul lieu.</p></li>
+          <li><h3>Notes et résultats</h3><p>De l'encodage à la publication, sans ressaisie.</p></li>
+          <li><h3>Examens et travaux</h3><p>Le suivi des évaluations tout au long de l'année.</p></li>
+          <li><h3>Mémoires</h3><p>L'accompagnement des travaux de fin d'études.</p></li>
+          <li><h3>Documents officiels</h3><p>Relevés et attestations générés et vérifiables.</p></li>
+          <li><h3>Espaces dédiés</h3><p>Une vue adaptée à chaque acteur de l'université.</p></li>
         </ul>
       </div>
     </section>
 
-    <!-- ===== Écoles ===== -->
-    <section class="section offer offer-ecole" id="ecoles">
-      <div class="wrap offer-grid offer-grid-reverse">
-        <div class="offer-intro reveal">
-          <span class="tag tag-ecole">Offre Écoles</span>
-          <h2>StudyNet360 pour les écoles</h2>
-          <p>Une solution adaptée aux écoles, pour suivre la scolarité des élèves et faciliter le travail de la direction, des enseignants et des parents.</p>
+    <!-- Écoles -->
+    <section class="offer offer-ecole" id="ecoles" aria-labelledby="t-ecole">
+      <div class="wrap offer-grid">
+        <div class="offer-head">
+          <p class="kicker">Pour les écoles</p>
+          <h2 id="t-ecole">La scolarité de chaque élève, suivie avec soin.</h2>
+          <p>La direction, les enseignants et les parents disposent d'un outil clair pour suivre la progression des élèves.</p>
           <a href="#contact" class="btn btn-ecole" data-type="École">Demander un devis</a>
         </div>
-        <ul class="features reveal">
-          <li><span class="dot"></span><div><h3>Organisation scolaire</h3><p>Classes, matières et années scolaires.</p></div></li>
-          <li><span class="dot"></span><div><h3>Suivi des notes</h3><p>Des points encodés et consultables simplement.</p></div></li>
-          <li><span class="dot"></span><div><h3>Proclamations</h3><p>Des résultats préparés et publiés en toute sécurité.</p></div></li>
-          <li><span class="dot"></span><div><h3>Bulletins et documents</h3><p>Des documents officiels fiables et vérifiables.</p></div></li>
-          <li><span class="dot"></span><div><h3>Élèves et parents</h3><p>Un accès pour suivre les résultats et la scolarité.</p></div></li>
-          <li><span class="dot"></span><div><h3>Direction</h3><p>Une vue d'ensemble sur la vie de l'école.</p></div></li>
+        <ul class="offer-list">
+          <li><h3>Organisation scolaire</h3><p>Classes, matières et années scolaires.</p></li>
+          <li><h3>Suivi des notes</h3><p>Des points encodés et consultés simplement.</p></li>
+          <li><h3>Proclamations</h3><p>Des résultats préparés et publiés en toute sécurité.</p></li>
+          <li><h3>Bulletins et documents</h3><p>Des documents officiels fiables et vérifiables.</p></li>
+          <li><h3>Élèves et parents</h3><p>Un accès pour suivre les résultats de près.</p></li>
+          <li><h3>Direction</h3><p>Une vue d'ensemble sur la vie de l'école.</p></li>
         </ul>
       </div>
     </section>
 
-    <!-- ===== Comment ça marche ===== -->
-    <section class="section steps-section" id="fonctionnement">
+    <!-- Comment ça marche -->
+    <section class="steps-section" id="fonctionnement" aria-labelledby="t-steps">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="tag">Comment ça marche</span>
-          <h2>Votre établissement en ligne en trois étapes</h2>
-        </div>
+        <h2 id="t-steps" class="center">De la première prise de contact à l'utilisation quotidienne.</h2>
         <ol class="steps">
-          <li class="step reveal">
-            <span class="step-num">1</span>
-            <h3>Prise de contact</h3>
-            <p>Nous échangeons sur vos besoins et préparons un devis adapté à votre établissement.</p>
+          <li>
+            <span class="step-n" aria-hidden="true">1</span>
+            <h3>On échange</h3>
+            <p>Nous écoutons vos besoins et préparons un devis adapté à votre établissement.</p>
           </li>
-          <li class="step reveal">
-            <span class="step-num">2</span>
-            <h3>Mise en place</h3>
+          <li>
+            <span class="step-n" aria-hidden="true">2</span>
+            <h3>On installe</h3>
             <p>Votre portail est configuré à votre nom, avec votre logo et vos utilisateurs.</p>
           </li>
-          <li class="step reveal">
-            <span class="step-num">3</span>
-            <h3>Accompagnement</h3>
-            <p>Nous formons vos équipes et restons à vos côtés au quotidien.</p>
+          <li>
+            <span class="step-n" aria-hidden="true">3</span>
+            <h3>On vous accompagne</h3>
+            <p>Vos équipes sont formées, et nous restons disponibles au quotidien.</p>
           </li>
         </ol>
-        <div class="assets reveal">
-          <div class="asset"><strong>Portail dédié</strong><span>Une adresse propre à votre établissement</span></div>
-          <div class="asset"><strong>Accès sécurisé</strong><span>Chaque utilisateur voit ce qui le concerne</span></div>
-          <div class="asset"><strong>Accessible partout</strong><span>Sur ordinateur, tablette et téléphone</span></div>
-        </div>
+        <ul class="facts">
+          <li><strong>Un portail à votre nom</strong><span>Une adresse propre à votre établissement.</span></li>
+          <li><strong>Un accès par rôle</strong><span>Chacun voit uniquement ce qui le concerne.</span></li>
+          <li><strong>Partout</strong><span>Sur ordinateur, tablette et téléphone.</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ===== À propos ===== -->
-    <section class="section about" id="apropos">
+    <!-- À propos -->
+    <section class="about" id="apropos" aria-labelledby="t-about">
       <div class="wrap about-grid">
-        <img class="about-photo reveal" src="assets/img/about.jpg" alt="" loading="lazy">
-        <div class="reveal">
-          <span class="tag">À propos</span>
-          <h2>Une solution conçue à Kinshasa</h2>
-          <p>StudyNet360 est développé par <strong>Numerika 360 SARL</strong>, une entreprise congolaise spécialisée dans les solutions numériques pour les institutions.</p>
-          <p>Notre objectif : offrir aux établissements d'enseignement des outils modernes, fiables et adaptés à leur réalité.</p>
-          <a href="https://numerika360sarl.com/" class="link-arrow" target="_blank" rel="noopener">Découvrir Numerika 360 →</a>
+        <h2 id="t-about">Conçu à Kinshasa, pour les établissements d'ici.</h2>
+        <div class="about-text">
+          <p>StudyNet360 est développé par <strong>Numerika 360 SARL</strong>, une entreprise congolaise qui conçoit des solutions numériques pour les institutions.</p>
+          <p>Nous connaissons le quotidien des universités et des écoles de la RDC, et nous construisons des outils qui s'y adaptent, pas l'inverse.</p>
+          <a href="https://numerika360sarl.com/" class="text-link" target="_blank" rel="noopener">Découvrir Numerika 360</a>
         </div>
       </div>
     </section>
 
-    <!-- ===== Contact / Devis ===== -->
-    <section class="section contact" id="contact">
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="t-contact">
       <div class="wrap contact-grid">
-        <div class="contact-info reveal">
-          <span class="tag tag-light">Contact</span>
-          <h2>Parlons de votre projet</h2>
-          <p>Chaque établissement est unique. Laissez-nous vos coordonnées : nous vous recontactons pour échanger sur vos besoins et vous proposer un devis.</p>
-          <ul class="contact-list">
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-              <a href="mailto:contact@numerika360sarl.com">contact@numerika360sarl.com</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
-              <span><a href="tel:+243853670299">+243 853 670 299</a> · <a href="tel:+243837576513">+243 837 576 513</a></span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
-              <a href="https://wa.me/243853670299" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-              <span>Kinshasa, République démocratique du Congo</span>
-            </li>
-          </ul>
+        <div class="contact-info">
+          <h2 id="t-contact">Parlons de votre établissement.</h2>
+          <p>Chaque établissement a ses besoins. Laissez-nous vos coordonnées : nous vous rappelons pour en discuter et vous proposer un devis.</p>
+          <dl class="contact-list">
+            <div><dt>E-mail</dt><dd><a href="mailto:contact@numerika360sarl.com">contact@numerika360sarl.com</a></dd></div>
+            <div><dt>Téléphone</dt><dd><a href="tel:+243853670299">+243 853 670 299</a><br><a href="tel:+243837576513">+243 837 576 513</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/243853670299" target="_blank" rel="noopener">Nous écrire</a></dd></div>
+            <div><dt>Adresse</dt><dd>Kinshasa, RDC</dd></div>
+          </dl>
         </div>
 
-        <form class="contact-form reveal" id="devis-form" novalidate>
-          <h3>Demander un devis</h3>
-          <fieldset class="type-switch">
+        <form class="form" id="devis-form" novalidate>
+          <fieldset class="segmented">
             <legend>Vous représentez</legend>
-            <label><input type="radio" name="type" value="Université" checked> <span>Une université</span></label>
-            <label><input type="radio" name="type" value="École"> <span>Une école</span></label>
+            <label><input type="radio" name="type" value="Université" checked><span>Une université</span></label>
+            <label><input type="radio" name="type" value="École"><span>Une école</span></label>
           </fieldset>
           <div class="field">
             <label for="f-nom">Nom complet</label>
@@ -197,21 +215,18 @@
               <input id="f-tel" name="telephone" type="tel" autocomplete="tel" required>
             </div>
             <div class="field">
-              <label for="f-email">E-mail <small>(facultatif)</small></label>
+              <label for="f-email">E-mail <span class="opt">facultatif</span></label>
               <input id="f-email" name="email" type="email" autocomplete="email">
             </div>
           </div>
           <div class="field">
-            <label for="f-msg">Votre message <small>(facultatif)</small></label>
-            <textarea id="f-msg" name="message" rows="4" placeholder="Parlez-nous brièvement de votre établissement et de vos besoins."></textarea>
+            <label for="f-msg">Message <span class="opt">facultatif</span></label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="Taille de l'établissement, besoins particuliers…"></textarea>
           </div>
-          <p class="form-error" id="form-error" role="alert" hidden>Merci de remplir votre nom, votre établissement et votre téléphone.</p>
+          <p class="form-error" id="form-error" role="alert" hidden>Indiquez votre nom, votre établissement et votre téléphone pour continuer.</p>
           <div class="form-actions">
-            <button type="submit" class="btn btn-whatsapp" data-channel="whatsapp">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-              Envoyer par WhatsApp
-            </button>
-            <button type="submit" class="btn btn-outline" data-channel="email">Envoyer par e-mail</button>
+            <button type="submit" class="btn btn-ink" data-channel="whatsapp">Envoyer sur WhatsApp</button>
+            <button type="submit" class="btn btn-ghost" data-channel="email">Envoyer par e-mail</button>
           </div>
         </form>
       </div>
@@ -219,28 +234,27 @@
 
   </main>
 
-  <!-- ===== Pied de page ===== -->
   <footer class="footer">
     <div class="wrap footer-grid">
-      <div>
-        <img src="assets/img/studynet360-logo-blanc.svg" alt="StudyNet360" class="footer-logo">
+      <div class="footer-brand">
+        <img src="assets/img/studynet360-logo-blanc.svg" alt="StudyNet360" width="168" height="56">
         <p>La plateforme de gestion académique pour universités et écoles.</p>
       </div>
-      <nav class="footer-links" aria-label="Liens du pied de page">
+      <nav class="footer-col" aria-label="Plan du site">
         <a href="#universites">Universités</a>
         <a href="#ecoles">Écoles</a>
         <a href="#fonctionnement">Comment ça marche</a>
         <a href="#apropos">À propos</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="footer-contact">
+      <div class="footer-col">
         <a href="mailto:contact@numerika360sarl.com">contact@numerika360sarl.com</a>
         <a href="tel:+243853670299">+243 853 670 299</a>
         <a href="tel:+243837576513">+243 837 576 513</a>
       </div>
     </div>
     <div class="wrap footer-bottom">
-      <span>© <span id="year">2026</span> StudyNet360 · Numerika 360 SARL. Tous droits réservés.</span>
+      <p>© <span id="year">2026</span> StudyNet360, une solution Numerika 360 SARL.</p>
     </div>
   </footer>
 

@@ -9,7 +9,7 @@ studynet360-vitrine/
 ├── index.html          # la page (sections : accueil, universités, écoles, fonctionnement, à propos, contact)
 ├── css/style.css       # styles et responsive
 ├── js/main.js          # navbar active, menu mobile, formulaire de devis
-└── assets/img/         # logo (SVG), favicons, images
+└── assets/img/         # logo (SVG), icône, favicons
 ```
 
 ## Voir le site
